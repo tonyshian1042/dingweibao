@@ -30,7 +30,7 @@
                 shape="circle"
                 size="mini"
                 mode="dark"
-                v-if="detail.is_message"
+                v-if="detail.is_message == '1'"
               />
               <u-tag text="未发短信" type="info" shape="circle" size="mini" mode="dark" v-else />
             </block>

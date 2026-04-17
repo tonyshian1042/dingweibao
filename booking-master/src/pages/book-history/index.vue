@@ -38,7 +38,7 @@
               shape="circle"
               size="mini"
               mode="dark"
-              v-if="item.mobile && !item.is_message"
+              v-if="item.mobile && item.is_message != '1'"
             />
           </view>
           <view class="bottom">
@@ -94,7 +94,7 @@
                 shape="circle"
                 size="mini"
                 mode="dark"
-                v-if="bookDetail.is_message"
+                v-if="bookDetail.is_message == '1'"
               />
               <u-tag text="未发短信" type="info" shape="circle" size="mini" mode="dark" v-else />
             </block>

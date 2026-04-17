@@ -39,12 +39,12 @@
                 shape="circle"
                 size="mini"
                 mode="dark"
-                v-if="book.is_message"
+                v-if="book.is_message == '1'"
               />
               <view style="flex:1" v-else>
                 <u-tag text="未发短信" type="info" shape="circle" size="mini" mode="dark" />
               </view>
-              <view class="send" v-if="!book.is_message" @tap="sendMessage">
+              <view class="send" v-if="book.is_message != '1'" @tap="sendMessage">
                 <u-icon name="email-fill" color="#636D8F" size="30"></u-icon>
                 <text>补发短信</text>
               </view>

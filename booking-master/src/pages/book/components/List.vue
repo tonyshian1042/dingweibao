@@ -29,7 +29,7 @@
                   type="info"
                   size="mini"
                   mode="dark"
-                  v-if="item.mobile && !item.is_message"
+                  v-if="item.mobile && item.is_message != '1'"
                 />
                 <u-tag
                   text="有备注"
