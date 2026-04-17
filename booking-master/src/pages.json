@@ -127,7 +127,7 @@
         "requiresAuth": false
       },
       "style": {
-        "navigationBarTitleText": "客户管理"
+        "navigationBarTitleText": "老客唤醒"
       }
     },
     {
@@ -167,7 +167,7 @@
         "pagePath": "pages/customer/index",
         "iconPath": "static/images/tabbar/customer.png",
         "selectedIconPath": "static/images/tabbar/customer_press.png",
-        "text": "客户管理"
+        "text": "老客唤醒"
       },
       {
         "pagePath": "pages/user/index",
