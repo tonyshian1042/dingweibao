@@ -1,0 +1,8 @@
+mysql-data/
+fastadmin/
+*.zip
+*.sql.gz
+*.sql
+.env
+.git
+booking-master/

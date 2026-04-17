@@ -1,0 +1,27 @@
+# Secrets
+.env
+
+# Regenerable dependencies
+fastadmin/vendor/
+fastadmin/node_modules/
+fastadmin/public/assets/libs/
+fastadmin/runtime/
+booking-master/node_modules/
+booking-master/unpackage/
+
+# Authoritative inputs (not project state — kept in folder, out of git)
+*.zip
+*.sql.gz
+*.sql
+
+# OS / editor noise
+.DS_Store
+*.swp
+
+# Smoke test run artifacts (source committed; PNGs + report are per-run)
+smoke-test/screenshots/
+smoke-test/report.json
+
+# Legacy / safety
+mysql-data/
+/data/

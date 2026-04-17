@@ -1,0 +1,33 @@
+<?php
+
+return [
+    'Id'              => 'ID',
+    'Message_temp_id' => '短信模板ID',
+    'Temp_promote_id' => '营销模板',
+    'Storeimage'      => '店铺头像',
+    'City'            => '省市区',
+    'Name'            => '门店名称',
+    'Member'          => '联系人',
+    'Mobile'          => '联系电话',
+    'Address'         => '门店地址',
+    'Rulelist'        => '权限',
+    'Rulelist 1'      => '订位管理',
+    'Rulelist 2'      => '座位管理',
+    'Rulelist 3'      => '历史订座',
+    'Rulelist 4'      => '短信明细',
+    'Rulelist 5'      => '短信充值',
+    'Rulelist 6'      => '短信模板',
+    'Rulelist 7'      => '拨打电话',
+    'Rulelist 8'      => '营销任务',
+    'Sms_total'       => '短信剩余总数',
+    'Price'           => '商户余额',
+    'Status'          => '状态',
+    'Status 0'        => '停用',
+    'Set status to 0' => '设为停用',
+    'Status 1'        => '启用',
+    'Set status to 1' => '设为启用',
+    'Weigh'           => '权重',
+    'Createtime'      => '创建时间',
+    'Updatetime'      => '更新时间',
+    'Deletetime'      => '删除时间'
+];

@@ -1,0 +1,186 @@
+{
+  "easycom": {
+    "^u-(.*)": "uview-ui/components/u-$1/u-$1.vue"
+  },
+  "pages": [
+    {
+      "path": "pages/book/index",
+      "name": "book",
+      "meta": {
+        "requiresAuth": true
+      },
+      "style": {
+        "navigationBarTitleText": "订位宝",
+        "navigationBarBackgroundColor": "#F33F3D",
+        "navigationBarTextStyle": "white",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/login/index",
+      "name": "login",
+      "meta": {
+        "requiresAuth": false
+      },
+      "style": {
+        "navigationBarBackgroundColor": "#F33F3D",
+        "navigationBarTextStyle": "white",
+        "disableScroll": true
+      }
+    },
+    {
+      "path": "pages/recharge/index",
+      "name": "recharge",
+      "meta": {
+        "requiresAuth": true
+      },
+      "style": {
+        "navigationBarTitleText": "充值"
+      }
+    },
+    {
+      "path": "pages/recharge/record",
+      "name": "rechargeRecord",
+      "meta": {
+        "requiresAuth": true
+      },
+      "style": {
+        "navigationBarTitleText": "充值记录"
+      }
+    },
+    {
+      "path": "pages/recharge/success",
+      "name": "rechargeSuccess",
+      "meta": {
+        "requiresAuth": true
+      },
+      "style": {
+        "navigationBarTitleText": "充值"
+      }
+    },
+    {
+      "path": "pages/user/index",
+      "name": "user",
+      "meta": {
+        "requiresAuth": true
+      },
+      "style": {
+        "navigationBarTitleText": "订位宝",
+        "navigationBarTextStyle": "white",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/sms/index",
+      "name": "sms",
+      "meta": {
+        "requiresAuth": true
+      },
+      "style": {
+        "navigationBarTitleText": "短信明细"
+      }
+    },
+    {
+      "path": "pages/sms/template",
+      "name": "smsTemplate",
+      "meta": {
+        "requiresAuth": true
+      },
+      "style": {
+        "navigationBarTitleText": "短信模板管理"
+      }
+    },
+    {
+      "path": "pages/sms/send",
+      "name": "sendSms",
+      "meta": {
+        "requiresAuth": true
+      },
+      "style": {
+        "navigationBarTitleText": "发短信"
+      }
+    },
+    {
+      "path": "pages/marketing/index",
+      "name": "marketing",
+      "meta": {
+        "requiresAuth": true
+      },
+      "style": {
+        "navigationBarTitleText": "营销任务"
+      }
+    },
+    {
+      "path": "pages/book-history/index",
+      "name": "bookHistory",
+      "meta": {
+        "requiresAuth": true
+      },
+      "style": {
+        "navigationBarTitleText": "订座历史"
+      }
+    },
+    {
+      "path": "pages/customer/index",
+      "name": "customer",
+      "meta": {
+        "requiresAuth": false
+      },
+      "style": {
+        "navigationBarTitleText": "客户管理"
+      }
+    },
+    {
+      "path": "pages/seat/index",
+      "name": "seat",
+      "meta": {
+        "requiresAuth": true
+      },
+      "style": {
+        "navigationBarTitleText": "座位管理",
+        "navigationBarBackgroundColor": "#F33F3D",
+        "navigationBarTextStyle": "white",
+        "disableScroll": true,
+        "backgroundColor": "#F33F3D"
+      }
+    }
+  ],
+  "tabBar": {
+    "color": "#202123",
+    "selectedColor": "#000000",
+    "borderStyle": "white",
+    "backgroundColor": "#ffffff",
+    "list": [
+      {
+        "pagePath": "pages/book/index",
+        "iconPath": "static/images/tabbar/home.png",
+        "selectedIconPath": "static/images/tabbar/home_press.png",
+        "text": "预约管理"
+      },
+      {
+        "pagePath": "pages/seat/index",
+        "iconPath": "static/images/tabbar/seat.png",
+        "selectedIconPath": "static/images/tabbar/seat_press.png",
+        "text": "座位管理"
+      },
+      {
+        "pagePath": "pages/customer/index",
+        "iconPath": "static/images/tabbar/customer.png",
+        "selectedIconPath": "static/images/tabbar/customer_press.png",
+        "text": "客户管理"
+      },
+      {
+        "pagePath": "pages/user/index",
+        "iconPath": "static/images/tabbar/user.png",
+        "selectedIconPath": "static/images/tabbar/user_press.png",
+        "text": "我的"
+      }
+    ]
+  },
+  "globalStyle": {
+    "navigationBarTextStyle": "black",
+    "navigationBarTitleText": "订位宝",
+    "navigationBarBackgroundColor": "#FFFFFF",
+    "backgroundColor": "#FFFFFF"
+  }
+}
