@@ -105,8 +105,9 @@ const copyBookInfo = (deatil = {}) => {
   const sexName = formatSex(sex)
   uni.setClipboardData({
     data: `【新订座】\n座位号：${seat_type} - ${seat_name}\n客户名称：${book_name}${sexName}\n人数：${book_member}\n时间：${time} (周${day})\n手机：${mobile ||
-      '未填写手机'}${mobile ? (is_message ? '(已发短信)' : '(未发短信)') : ''}\n备注：${remark ||
-      '无备注'}`,
+      '未填写手机'}${
+      mobile ? (is_message == '1' ? '(已发短信)' : '(未发短信)') : ''
+    }\n备注：${remark || '无备注'}`,
     success() {
       uni.showToast({
         title: '客户信息已复制到剪切板',
