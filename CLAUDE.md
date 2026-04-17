@@ -38,6 +38,8 @@ Linear (team **TON**, workspace TonyHQ) is the source of truth for goals, milest
 
 This comment is the async handoff channel to the PM. Terse is fine; silent is not.
 
+**Session handoff context belongs in Linear, not in session prompts.** When a session ends mid-flight (compaction, restart, context switch), the next session's starting brief is whichever Linear ticket is in progress — do NOT stash "helpful context for the new session" as a paste-block Tony has to carry forward by hand. If there is state the next session needs (a decision, a blocker, a partial fix, a repro note, a commit SHA), post it as a comment on the relevant ticket before the session ends. Linear is the source of truth; session summaries are disposable. Tony should be able to start a fresh session with nothing but "pick up TON-xx" and have Claude Code reconstruct context from the ticket thread.
+
 **Creating issues mid-session is encouraged.** If a bug, smell, or follow-up surfaces while working a ticket:
 - If trivial and in-scope: create a new issue, work it, close it in the same session. Leaves a trail for the PM without slowing delivery.
 - If out of scope: create a new issue, leave it unassigned, and move on. PM will triage.
